@@ -29,8 +29,8 @@
   "include": [
     {
       "python": "3.12",
-      "pip+casatasks": "6.8.0.5",
-      "pip+casatestutils": "6.8.0.5"
+      "pip+casatasks": "6.8.0.8",
+      "pip+casatestutils": "6.8.0.8"
     }
   ],
   "benchmark_dir": "benchmarks",
